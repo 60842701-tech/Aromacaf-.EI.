@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom">
+        <div class="container">
+           <a class="navbar-brand fw-bold" href="index.html">
+            <span class="brand-mark">☕</span> Aroma Café</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+              <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contactos.html">Contactos</a></ul></li>
+                    <li class="nav-item"><a class="nav-link active" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+                </ul>
+
+              </div>
+        </div>
+    </nav>
+    
+    <main class="container py-4 py-lg-5">
+           <header class="text-center page-heading mb-4"><p class="eyebrow mb-1">ESTAMOS PARA ATENDERTE</p><h1 class="h2 fw-bold">CONTÁCTANOS</h1><p class="text-secondary">¿Tienes consultas, pedidos especiales o deseas reservar una mesa? Escríbenos aquí.</p></header>
+           <div class="row g-4 justify-content-center">
+               <div class="col-lg-7"><section class="contact-card h-100"><h2 class="h4 fw-bold mb-3">Envíanos un mensaje</h2>
+           <form id="contactForm">
+              <div class="row g-3"><div class="col-md-6"><label for="nombre" class="form-label small">Nombre completo</label><input id="nombre" name="nombre" class="form-control" type="text" placeholder="Ej. Ana Torres" required></div>
+              <div class="col-md-6"><label for="correo" class="form-label small">Correo electrónico</label><input id="correo" name="correo" class="form-control" type="email" placeholder="nombre@dominio.com" required></div>
+              <div class="col-12"><label for="motivo" class="form-label small">Motivo de consulta</label><select id="motivo" name="motivo" class="form-select" required><option value="" selected disabled>Seleccione una opción...</option><option>Reservar una mesa</option><option>Pedido de productos</option><option>Información general</option><option>Otro</option></select></div>
+              <div class="col-12"><label for="mensaje" class="form-label small">Mensaje</label><textarea id="mensaje" name="mensaje" rows="4" class="form-control" placeholder="Escribe tu mensaje aquí..." required></textarea></div>
+              <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="terminos" required><label class="form-check-label small" for="terminos">Acepto los términos y condiciones</label></div></div>
+              <div class="col-12 d-flex gap-2"><button class="btn btn-success btn-sm" type="submit">➤ Enviar consulta</button><button class="btn btn-outline-danger btn-sm" type="reset">Limpiar</button></div>
+              <div class="col-12"><p id="formMessage" class="small text-success mb-0" role="status"></p></div></div>
+            </form></section></div>
+              <div class="col-lg-5"><aside class="contact-card h-100"><h2 class="h4 fw-bold mb-2">Información de la Cafetería</h2><p class="small text-secondary">Estamos listos para atenderte o resolver tus pedidos.</p>
+                <ul class="contact-list small"><li><span></span><div><strong>Dirección:</strong> Av. Las Flores 435, Lima</div></li><li><div><strong>Teléfono:</strong> (01) 999-99990</div></li><li><span></span><div><strong>Horario:</strong> Lun - Dom de 7:30 a. m. a 9:00 p. m.</div></li></ul>
+                   <img src="imagenes/BARISTA.avif" class="img-fluid contact-img w-100" alt="atención"></aside></div>
+            </div>
+    </main>
+
+    <footer class="site-footer"><div class="container text-center">Aroma Café — A tu lado.</div></footer>
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</html>
